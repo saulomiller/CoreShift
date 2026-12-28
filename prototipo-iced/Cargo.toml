@@ -1,0 +1,18 @@
+[package]
+name = "coreshift-preview"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+
+[dependencies]
+coreshift-core = { path = "../crates/coreshift-core" }
+coreshift-windows = { path = "../crates/coreshift-windows" }
+iced = { version = "=0.14.0", default-features = false, features = ["tiny-skia", "thread-pool", "svg", "advanced"] }
+png = {version="0.18", optional=true}
+
+[features]
+preview = ["dep:png"]
+
+[profile.release]
+strip = "symbols"

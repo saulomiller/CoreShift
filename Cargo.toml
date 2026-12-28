@@ -1,0 +1,4 @@
+[workspace]
+resolver = "3"
+members = ["crates/coreshift-core", "crates/coreshift-windows"]
+exclude = ["prototipo-iced"]

@@ -1,0 +1,58 @@
+# Pesquisa, documentação interna e instruções locais
+/internal/
+AGENTS.md
+.ai-memory*
+.agents/
+.codex/
+.claude/
+/prototipo-iced/DESIGN.md
+# Guia local do protótipo com links para as capturas privadas
+/prototipo-iced/README.md
+/prototipo-iced/previews/
+
+# Rust e saídas de distribuição. Os dois Cargo.lock ficam versionados.
+target/
+/dist/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.msi
+*.msix
+*.zip
+*.7z
+
+# Dados do CoreShift, diagnósticos e cópias de recuperação
+profiles.ini
+appearance.ini
+dvr-backup.ini
+recovery.json*
+*.journal
+*.journal.*
+*.bak
+*.tmp
+logs/
+*.log
+*.log.*
+*.dmp
+*.etl
+screenshots/
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+.cargo/credentials*
+*.pem
+*.key
+*.pfx
+*.p12
+.vs/
+.vscode/
+.idea/
+*.user
+*.swp
+Desktop.ini
+Thumbs.db
+.DS_Store
